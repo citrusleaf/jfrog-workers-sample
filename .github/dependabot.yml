@@ -1,0 +1,131 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /api
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/access/BEFORE_CREATE_TOKEN/token-validation
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/AFTER_CREATE/copy-deb-and-rpm
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/AFTER_DOWNLOAD/report-download-to-external-endpoint
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_COPY/restrict-overwrite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_CREATE/restrict-overwrite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_DOWNLOAD/resctrict-download-if-no-xray-scan-since
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_DOWNLOAD/restrict-download-by-property-value
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_DOWNLOAD/restrict-download-on-xray-critical-issues
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_MOVE/restrict-overwrite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_PROPERTY_CREATE/property-creation-permission
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_UPLOAD/allow-upload-by-pattern
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_UPLOAD/check-project-repository
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_UPLOAD/repo-quota
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/BEFORE_UPLOAD/restrict-overwrite
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/artifact-cleanup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/clean-docker-images
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/delete-by-property-value
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/delete-deprecated
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/delete-empty-dirs
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/oldBuildCleanup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/remote-backup
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/repoStats
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/GENERIC_EVENT/staging
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/eventCombinationWorkers/mavenSnapshotCleanupWhenRelease/AFTER_CREATE/mavenSnapshotCleanupWhenRelease_afterCreate
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /samples/artifactory/eventCombinationWorkers/mavenSnapshotCleanupWhenRelease/AFTER_MOVE/mavenSnapshotCleanupWhenRelease_afterMove
+    schedule:
+      interval: daily
